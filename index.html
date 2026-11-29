@@ -199,7 +199,7 @@ form .cta{width:100%;padding:15px;margin-top:4px}
   document.querySelectorAll('[data-open-quote]').forEach(function(b){b.addEventListener('click',function(){dlg.showModal();f.querySelector('input').focus()})});
   dlg.addEventListener('click',function(e){if(e.target===dlg||e.target.closest('[data-close]'))dlg.close()});
 
-  var ENDPOINT='https://formspree.io/f/FORM_ID';
+  var ENDPOINT='https://formspree.io/f/mkjraayg';
   f.addEventListener('submit',function(e){
     e.preventDefault();msg.className='msg';msg.textContent='';
     var bad=Array.prototype.find.call(f.elements,function(x){return x.willValidate&&!x.checkValidity()});
