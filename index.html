@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Production W — Réalisation, production, direction artistique</title>
+<meta name="description" content="Production W : réalisation, production et direction artistique. Fiction, flux, brand content, événementiel. Demandez un devis pour votre projet vidéo.">
+<link rel="canonical" href="https://production-w.com/">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Production W">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://production-w.com/">
+<meta property="og:title" content="Production W — Réalisation, production, direction artistique">
+<meta property="og:description" content="Fiction, flux, brand content, événementiel. Le showreel et une demande de devis en deux minutes.">
+<meta property="og:image" content="https://production-w.com/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="/media/poster.jpg" fetchpriority="high">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Production W","url":"https://production-w.com/","logo":"https://production-w.com/logo.png","image":"https://production-w.com/og.jpg","email":"contact@production-w.com","description":"Réalisation, production et direction artistique : fiction, flux, brand content, événementiel.","sameAs":["https://www.instagram.com/productionw._/","https://www.linkedin.com/company/76100297/","https://www.malt.fr/profile/victorwagner"]}
+</script>
+<style>
+:root{--ink:#000;--paper:#efece6;--mute:#8e8a83;--line:rgba(239,236,230,.22);--f:"Helvetica Neue",Helvetica,Inter,Arial,system-ui,sans-serif}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--ink);color:var(--paper);font-family:var(--f);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--paper);outline-offset:3px}
+.stage{position:fixed;inset:0;display:grid;place-items:center;overflow:hidden}
+.stage video{width:100%;height:100%;object-fit:contain;background:#000;display:block}
+.top,.bottom{position:fixed;left:0;right:0;z-index:2;display:flex;justify-content:space-between;gap:16px;padding:calc(18px + env(safe-area-inset-top)) clamp(16px,3vw,36px) 18px;pointer-events:none}
+.top{top:0;align-items:flex-start;background:linear-gradient(#000c,#0000)}
+.bottom{bottom:0;align-items:flex-end;padding-top:24px;padding-bottom:calc(16px + env(safe-area-inset-bottom));background:linear-gradient(#0000,#000c)}
+.top>*,.bottom>*{pointer-events:auto}
+.brand h1{margin:0;font-size:clamp(17px,1.6vw,22px);font-weight:700;letter-spacing:.04em;line-height:1}
+.brand p{margin:7px 0 0;font-size:13px;color:var(--mute);letter-spacing:.01em}
+.cta{appearance:none;border:1px solid var(--paper);background:var(--paper);color:#000;font:600 14px/1 var(--f);padding:13px 20px;border-radius:999px;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s}
+.cta:hover{background:transparent;color:var(--paper)}
+.ctrls{display:flex;gap:8px}
+.ctrl{appearance:none;display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:rgba(0,0,0,.35);color:var(--paper);font:500 13px/1 var(--f);padding:10px 14px;border-radius:999px;cursor:pointer;backdrop-filter:blur(6px)}
+.ctrl:hover{border-color:var(--paper)}
+.ctrl svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+footer{display:flex;align-items:center;gap:18px;font-size:12px;color:var(--mute)}
+footer nav{display:flex;gap:14px}
+footer nav a{text-decoration:none}
+footer nav a:hover{color:var(--paper)}
+.social{display:flex;gap:6px}
+.social a{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;color:var(--paper);opacity:.75}
+.social a:hover{opacity:1}
+.social svg{width:17px;height:17px;fill:currentColor}
+/* Formulaire */
+dialog{border:0;padding:0;background:transparent;color:var(--paper);max-width:none;max-height:none;width:100%;height:100%}
+dialog::backdrop{background:rgba(0,0,0,.72);backdrop-filter:blur(4px)}
+.sheet{position:absolute;right:0;top:0;bottom:0;width:min(460px,100%);background:#0c0c0c;border-left:1px solid var(--line);padding:calc(24px + env(safe-area-inset-top)) 28px 28px;overflow-y:auto}
+.sheet h2{margin:0 0 6px;font-size:22px;font-weight:700;letter-spacing:.01em}
+.sheet>p{margin:0 0 22px;color:var(--mute);font-size:14px;line-height:1.5}
+.close{position:absolute;top:calc(18px + env(safe-area-inset-top));right:18px;appearance:none;background:none;border:0;color:var(--paper);font-size:26px;line-height:1;cursor:pointer;padding:6px}
+form{display:grid;gap:14px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{display:grid;gap:6px;font-size:13px;color:#c9c5bd}
+label small{color:var(--mute)}
+input,select,textarea{width:100%;font:15px/1.4 var(--f);color:var(--paper);background:#000;border:1px solid var(--line);border-radius:8px;padding:11px 12px}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#8e8a83 50%),linear-gradient(135deg,#8e8a83 50%,transparent 50%);background-position:calc(100% - 17px) 50%,calc(100% - 12px) 50%;background-size:5px 5px;background-repeat:no-repeat}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--paper)}
+textarea{min-height:110px;resize:vertical}
+.hp{position:absolute;left:-9999px}
+form .cta{width:100%;padding:15px;margin-top:4px}
+.legal{font-size:12px;color:var(--mute);line-height:1.5;margin:0}
+.msg{font-size:14px;line-height:1.5;margin:0;min-height:1em}
+.msg.err{color:#ff9b8f}
+.done{display:none}
+.done h2{margin-top:40px}
+.sheet .social{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);align-items:center;gap:10px;font-size:12px;color:var(--mute)}
+@media (max-width:700px){
+  .stage video{height:auto;max-height:100%}
+  .top{background:none}
+  .cta{padding:11px 16px;font-size:13px}
+  .bottom{flex-direction:column;align-items:stretch;gap:14px}
+  .ctrls{justify-content:center}
+  footer{justify-content:space-between;flex-wrap:wrap;gap:8px}
+  footer nav{gap:12px}
+  .row{grid-template-columns:1fr}
+  .sheet{padding:calc(22px + env(safe-area-inset-top)) 20px 24px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main class="stage">
+  <video id="reel" autoplay muted loop playsinline preload="auto" poster="/media/poster.jpg" aria-label="Showreel Production W"></video>
+  <script>(function(){var v=document.getElementById('reel'),w=Math.max(screen.width,screen.height)*(window.devicePixelRatio||1),c=navigator.connection,small=w<1500||(c&&(c.saveData||/2g/.test(c.effectiveType||'')));v.src='/media/showreel-'+(small?'720':'1080')+'.mp4';if(small)v.poster='/media/poster-720.jpg';})();</script>
+  <noscript><video src="/media/showreel-720.mp4" controls muted loop playsinline poster="/media/poster.jpg"></video></noscript>
+</main>
+
+<header class="top">
+  <div class="brand">
+    <h1>PRODUCTION W</h1>
+    <p>Réalisation, production, direction artistique</p>
+  </div>
+  <button class="cta" type="button" data-ga="devis" data-open-quote>Demander un devis</button>
+</header>
+
+<div class="bottom">
+  <div class="ctrls">
+    <button class="ctrl" id="sound" type="button" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path class="w1" d="M16 9.5c.9.7 1.4 1.6 1.4 2.5s-.5 1.8-1.4 2.5"/><path class="x" d="M16.5 9.5l5 5M21.5 9.5l-5 5"/></svg>
+      <span>Activer le son</span>
+    </button>
+    <button class="ctrl" id="fs" type="button">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg>
+      <span>Plein écran</span>
+    </button>
+  </div>
+  <footer>
+    <div class="social" aria-label="Réseaux">
+      <a href="https://www.instagram.com/productionw._/" target="_blank" rel="noopener" aria-label="Instagram" data-social="instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.7.1-2.4.1-3.4 1.2-3.5 3.5-.1 1.2-.1 1.6-.1 4.7s0 3.5.1 4.7c.1 2.3 1.2 3.4 3.5 3.5 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c2.4-.1 3.4-1.2 3.5-3.5.1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c-.1-2.3-1.2-3.4-3.5-3.5-1.2-.1-1.6-.1-4.7-.1zm0 3.1a4.9 4.9 0 110 9.8 4.9 4.9 0 010-9.8zm0 8.1a3.2 3.2 0 100-6.4 3.2 3.2 0 000 6.4zm5.1-9.4a1.2 1.2 0 110 2.3 1.2 1.2 0 010-2.3z"/></svg></a>
+      <a href="https://www.linkedin.com/company/76100297/" target="_blank" rel="noopener" aria-label="LinkedIn" data-social="linkedin"><svg viewBox="0 0 24 24"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.4V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 110-4.2 2.1 2.1 0 010 4.2zm1.8 13.1H3.6V9h3.5v11.5z"/></svg></a>
+      <a href="https://www.malt.fr/profile/victorwagner" target="_blank" rel="noopener" aria-label="Malt" data-social="malt"><svg viewBox="0 0 24 24"><path d="M12 1.8a10.2 10.2 0 110 20.4 10.2 10.2 0 010-20.4zM6.6 16.4h2.1v-5.3l2.4 4.1h1.8l2.4-4.1v5.3h2.1V7.6h-2l-3.4 5.8-3.4-5.8h-2z" fill-rule="evenodd"/></svg></a>
+    </div>
+    <nav>
+      <a href="/mentions-legales.html">Mentions légales</a>
+      <a href="/confidentialite.html">Confidentialité</a>
+      <a href="#" data-cookie-settings>Cookies</a>
+    </nav>
+  </footer>
+</div>
+
+<dialog id="quote" aria-labelledby="qt">
+  <div class="sheet">
+    <button class="close" type="button" aria-label="Fermer" data-close>×</button>
+    <div class="ask">
+      <h2 id="qt">Demander un devis</h2>
+      <p>Quelques lignes sur votre projet, je vous réponds personnellement.</p>
+      <form id="qf" novalidate>
+        <label>Nom<input name="nom" autocomplete="name" required></label>
+        <div class="row">
+          <label>Email<input name="email" type="email" autocomplete="email" required></label>
+          <label>Téléphone <small>(facultatif)</small><input name="telephone" type="tel" autocomplete="tel"></label>
+        </div>
+        <div class="row">
+          <label>Type de projet<select name="type_projet" required>
+            <option value="">Choisir</option><option>Clip</option><option>Publicité</option><option>Film d'entreprise</option><option>Événement</option><option>Documentaire</option><option>Autre</option>
+          </select></label>
+          <label>Budget indicatif<select name="budget" required>
+            <option value="">Choisir</option><option>Moins de 10 000 €</option><option>10 000 à 50 000 €</option><option>Plus de 50 000 €</option><option>À définir</option>
+          </select></label>
+        </div>
+        <label>Date souhaitée<input name="date_souhaitee" type="date"></label>
+        <label>Message<textarea name="message" required placeholder="Le projet, le contexte, les envies…"></textarea></label>
+        <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p class="msg" role="status" aria-live="polite"></p>
+        <button class="cta" type="submit">Envoyer la demande</button>
+        <p class="legal">Vos informations servent uniquement à répondre à votre demande. <a href="/confidentialite.html">Confidentialité</a></p>
+      </form>
+    </div>
+    <div class="done" tabindex="-1">
+      <h2>Merci, demande envoyée.</h2>
+      <p>Je reviens vers vous très vite pour en parler.</p>
+      <button class="cta" type="button" data-close>Revoir le showreel</button>
+    </div>
+    <div class="social">
+      <span>Suivre Production W</span>
+      <a href="https://www.instagram.com/productionw._/" target="_blank" rel="noopener" aria-label="Instagram" data-social="instagram"><svg viewBox="0 0 24 24"><use href="#i-ig"/></svg></a>
+      <a href="https://www.linkedin.com/company/76100297/" target="_blank" rel="noopener" aria-label="LinkedIn" data-social="linkedin"><svg viewBox="0 0 24 24"><use href="#i-li"/></svg></a>
+      <a href="https://www.malt.fr/profile/victorwagner" target="_blank" rel="noopener" aria-label="Malt" data-social="malt"><svg viewBox="0 0 24 24"><use href="#i-ma"/></svg></a>
+    </div>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  // Icônes du formulaire : copie de celles du pied de page
+  var ids={instagram:'i-ig',linkedin:'i-li',malt:'i-ma'},defs=document.createElementNS('http://www.w3.org/2000/svg','svg');
+  defs.setAttribute('style','display:none');
+  document.querySelectorAll('footer .social a').forEach(function(a){var s=document.createElementNS('http://www.w3.org/2000/svg','symbol');s.id=ids[a.dataset.social];s.setAttribute('viewBox','0 0 24 24');s.innerHTML=a.querySelector('svg').innerHTML;defs.appendChild(s)});
+  document.body.prepend(defs);
+
+  var ev=function(n,p){if(window.gaEvent)window.gaEvent(n,p)};
+  var v=document.getElementById('reel'),snd=document.getElementById('sound'),fs=document.getElementById('fs');
+  function syncSound(){var on=!v.muted;snd.setAttribute('aria-pressed',on);snd.querySelector('span').textContent=on?'Couper le son':'Activer le son';snd.querySelector('.x').style.display=on?'none':'';snd.querySelector('.w1').style.display=on?'':'none'}
+  syncSound();
+  snd.addEventListener('click',function(){v.muted=!v.muted;if(!v.muted){if(v.paused)v.play();ev('video_unmute',{video:'showreel'})}syncSound()});
+  fs.addEventListener('click',function(){
+    if(document.fullscreenElement)return document.exitFullscreen();
+    if(v.requestFullscreen)v.requestFullscreen();else if(v.webkitEnterFullscreen)v.webkitEnterFullscreen();
+    ev('video_fullscreen',{video:'showreel'});
+  });
+  v.addEventListener('volumechange',syncSound);
+  var p=v.play();if(p&&p.catch)p.catch(function(){});
+
+  document.querySelectorAll('[data-social]').forEach(function(a){a.addEventListener('click',function(){ev('social_click',{network:a.dataset.social,link_url:a.href})})});
+
+  var dlg=document.getElementById('quote'),f=document.getElementById('qf'),msg=f.querySelector('.msg');
+  document.querySelectorAll('[data-open-quote]').forEach(function(b){b.addEventListener('click',function(){dlg.showModal();f.querySelector('input').focus()})});
+  dlg.addEventListener('click',function(e){if(e.target===dlg||e.target.closest('[data-close]'))dlg.close()});
+
+  var ENDPOINT='https://formspree.io/f/FORM_ID';
+  f.addEventListener('submit',function(e){
+    e.preventDefault();msg.className='msg';msg.textContent='';
+    var bad=Array.prototype.find.call(f.elements,function(x){return x.willValidate&&!x.checkValidity()});
+    if(bad){msg.className='msg err';msg.textContent=bad.type==='email'&&bad.value?'Cette adresse email ne semble pas valide.':'Merci de remplir : '+bad.closest('label').firstChild.textContent.trim()+'.';bad.focus();return}
+    var btn=f.querySelector('button[type=submit]');btn.disabled=true;btn.textContent='Envoi…';
+    var data=new FormData(f);data.append('_subject','Demande de devis — '+(data.get('type_projet')||'projet'));
+    fetch(ENDPOINT,{method:'POST',body:data,headers:{Accept:'application/json'}}).then(function(r){
+      if(!r.ok)throw 0;
+      ev('generate_lead',{form:'devis',project_type:data.get('type_projet'),budget:data.get('budget')});
+      dlg.querySelector('.ask').style.display='none';var d=dlg.querySelector('.done');d.style.display='block';d.focus();f.reset();
+    }).catch(function(){msg.className='msg err';msg.textContent="L'envoi n'a pas abouti. Réessayez, ou écrivez à contact@production-w.com."}).finally(function(){btn.disabled=false;btn.textContent='Envoyer la demande'});
+  });
+})();
+</script>
+<script defer src="/assets/consent-ga.js" data-ga="G-XXXXXXXXXX" data-lang="fr" data-privacy="/confidentialite.html" data-bg="#0c0c0c" data-fg="#efece6" data-border="rgba(239,236,230,.22)" data-shadow="0 10px 30px rgba(0,0,0,.6)" data-radius="12px" data-font="'Helvetica Neue',Helvetica,Arial,system-ui,sans-serif" data-btn-radius="999px" data-yes-bg="#efece6" data-yes-fg="#000" data-yes-border="#efece6" data-no-fg="#efece6" data-no-border="rgba(239,236,230,.35)" data-link="#efece6"></script>
+</body>
+</html>
