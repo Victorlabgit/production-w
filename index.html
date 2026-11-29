@@ -92,7 +92,7 @@ form .cta{width:100%;padding:15px;margin-top:4px}
 <body>
 <main class="stage">
   <video id="reel" autoplay muted loop playsinline preload="auto" poster="/media/poster.jpg" aria-label="Showreel Production W"></video>
-  <script>(function(){var v=document.getElementById('reel'),w=Math.max(screen.width,screen.height)*(window.devicePixelRatio||1),c=navigator.connection,small=w<1500||(c&&(c.saveData||/2g/.test(c.effectiveType||'')));v.src='/media/showreel-'+(small?'720':'1080')+'.mp4';if(small)v.poster='/media/poster-720.jpg';})();</script>
+  <script>(function(){var v=document.getElementById('reel'),w=Math.min(screen.width,screen.height),c=navigator.connection,small=w<900||(c&&(c.saveData||/2g/.test(c.effectiveType||'')));v.src='/media/showreel-'+(small?'720':'1080')+'.mp4';if(small)v.poster='/media/poster-720.jpg';})();</script>
   <noscript><video src="/media/showreel-720.mp4" controls muted loop playsinline poster="/media/poster.jpg"></video></noscript>
 </main>
 
