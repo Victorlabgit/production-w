@@ -79,7 +79,7 @@ form .cta{width:100%;padding:15px;margin-top:4px}
   .stage video{height:auto;max-height:100%}
   .top{background:none}
   .cta{padding:11px 16px;font-size:13px}
-  .bottom{flex-direction:column;align-items:stretch;gap:14px}
+  .bottom{flex-direction:column-reverse;align-items:stretch;gap:14px}
   .ctrls{justify-content:center}
   footer{justify-content:space-between;flex-wrap:wrap;gap:8px}
   footer nav{gap:12px}
@@ -105,16 +105,6 @@ form .cta{width:100%;padding:15px;margin-top:4px}
 </header>
 
 <div class="bottom">
-  <div class="ctrls">
-    <button class="ctrl" id="sound" type="button" aria-pressed="false">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path class="w1" d="M16 9.5c.9.7 1.4 1.6 1.4 2.5s-.5 1.8-1.4 2.5"/><path class="x" d="M16.5 9.5l5 5M21.5 9.5l-5 5"/></svg>
-      <span>Activer le son</span>
-    </button>
-    <button class="ctrl" id="fs" type="button">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg>
-      <span>Plein écran</span>
-    </button>
-  </div>
   <footer>
     <div class="social" aria-label="Réseaux">
       <a href="https://www.instagram.com/productionw._/" target="_blank" rel="noopener" aria-label="Instagram" data-social="instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.7.1-2.4.1-3.4 1.2-3.5 3.5-.1 1.2-.1 1.6-.1 4.7s0 3.5.1 4.7c.1 2.3 1.2 3.4 3.5 3.5 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c2.4-.1 3.4-1.2 3.5-3.5.1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c-.1-2.3-1.2-3.4-3.5-3.5-1.2-.1-1.6-.1-4.7-.1zm0 3.1a4.9 4.9 0 110 9.8 4.9 4.9 0 010-9.8zm0 8.1a3.2 3.2 0 100-6.4 3.2 3.2 0 000 6.4zm5.1-9.4a1.2 1.2 0 110 2.3 1.2 1.2 0 010-2.3z"/></svg></a>
@@ -127,6 +117,16 @@ form .cta{width:100%;padding:15px;margin-top:4px}
       <a href="#" data-cookie-settings>Cookies</a>
     </nav>
   </footer>
+  <div class="ctrls">
+    <button class="ctrl" id="sound" type="button" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path class="w1" d="M16 9.5c.9.7 1.4 1.6 1.4 2.5s-.5 1.8-1.4 2.5"/><path class="x" d="M16.5 9.5l5 5M21.5 9.5l-5 5"/></svg>
+      <span>Activer le son</span>
+    </button>
+    <button class="ctrl" id="fs" type="button">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg>
+      <span>Plein écran</span>
+    </button>
+  </div>
 </div>
 
 <dialog id="quote" aria-labelledby="qt">
@@ -191,6 +191,7 @@ form .cta{width:100%;padding:15px;margin-top:4px}
   });
   v.addEventListener('volumechange',syncSound);
   var p=v.play();if(p&&p.catch)p.catch(function(){});
+  document.addEventListener('visibilitychange',function(){if(!document.hidden&&v.paused){var q=v.play();if(q&&q.catch)q.catch(function(){})}});
 
   document.querySelectorAll('[data-social]').forEach(function(a){a.addEventListener('click',function(){ev('social_click',{network:a.dataset.social,link_url:a.href})})});
 
