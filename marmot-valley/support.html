@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Marmot Valley: help</title>
+<meta name="description" content="Help for the game Marmot Valley: lost town, purchases, ads, contact.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" type="image/png" href="img/icon-64.png"><link rel="apple-touch-icon" href="img/icon-180.png">
+<style>
+@font-face{font-family:"Lilita One";src:url(img/lilita.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Nunito;src:url(img/nunito.woff2) format("woff2");font-weight:200 1000;font-display:swap}
+*{box-sizing:border-box;margin:0}
+body{background:#e8f4ff;color:#14284b;font:500 17px/1.6 Nunito,system-ui,sans-serif;padding:max(28px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) 60px max(20px,env(safe-area-inset-left))}
+main{max-width:680px;margin:auto}
+header{display:flex;align-items:center;gap:14px;margin-bottom:26px}
+header img{width:58px;height:58px;border-radius:14px}
+header a{font:400 25px/1 "Lilita One",Nunito,sans-serif;color:#c01c30;text-decoration:none}
+nav{margin-left:auto;display:flex;gap:6px}
+nav a{min-height:44px;display:inline-flex;align-items:center;padding:0 14px;border-radius:12px;color:#14284b;font:800 15px/1 Nunito,sans-serif;text-decoration:none}
+nav a[aria-current=true]{background:#fff}
+h1{font:400 34px/1.1 "Lilita One",Nunito,sans-serif;margin-bottom:6px}
+h2{font:400 21px/1.2 "Lilita One",Nunito,sans-serif;margin:30px 0 6px}
+p,ul{margin:0 0 12px;max-width:64ch}ul{padding-left:20px}li{margin:4px 0}
+.date{color:#4a6284}a{color:#175ea8}
+:focus-visible{outline:3px solid #175ea8;outline-offset:3px;border-radius:6px}
+section[hidden]{display:none}
+</style>
+</head>
+<body>
+<main>
+<header><img src="img/icon-180.png" alt=""><a href="support.html">Marmot Valley</a><nav aria-label="Language"><a href="#en" id="nen" lang="en">English</a><a href="#fr" id="nfr" lang="fr">Français</a></nav></header>
+<section id="en-s" lang="en">
+<h1>Help</h1>
+<p>Write to mamiecaddie.lejeu@gmail.com. Tell us your phone model and what happened, a screenshot helps a lot.</p>
+<h2>I changed phones, where are my purchases?</h2>
+<p>Install the game with the same Apple or Google account. Your purchases come back on their own. If not: Town Hall, Settings, "Restore my purchases". Snowflakes that were already bought cannot be restored, neither store allows it.</p>
+<h2>I changed phones, where is my town?</h2>
+<p>Your town lives on your phone. It follows you if you set up the new phone from an iCloud or Google backup.</p>
+<h2>I paid and nothing arrived</h2>
+<p>Close the game completely and open it again with an internet connection: a payment that was interrupted is delivered at the next start. If a parent has to approve the purchase, it arrives after they say yes.</p>
+<h2>How do I get a refund?</h2>
+<p>Apple and Google handle refunds: <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> on iPhone, <a href="https://play.google.com/store/account/orderhistory">your Google Play orders</a> on Android.</p>
+<h2>The game is slow</h2>
+<p>Town Hall, Settings, Picture quality, "Light".</p>
+</section>
+<section id="fr-s" lang="fr" hidden>
+<h1>Aide</h1>
+<p>Écrivez à mamiecaddie.lejeu@gmail.com. Indiquez le modèle de votre téléphone et ce qui s'est passé, une capture d'écran aide beaucoup.</p>
+<h2>J'ai changé de téléphone, où sont mes achats ?</h2>
+<p>Installez le jeu avec le même compte Apple ou Google. Vos achats reviennent tout seuls. Sinon : Mairie, Réglages, « Retrouver mes achats ». Les flocons déjà achetés ne peuvent pas revenir, aucun des deux magasins ne le permet.</p>
+<h2>J'ai changé de téléphone, où est ma ville ?</h2>
+<p>Votre ville vit sur votre téléphone. Elle vous suit si vous installez le nouveau à partir d'une sauvegarde iCloud ou Google.</p>
+<h2>J'ai payé et rien n'est arrivé</h2>
+<p>Fermez complètement le jeu et rouvrez-le avec une connexion : un paiement interrompu est livré au lancement suivant. Si un parent doit accepter l'achat, il arrive après son accord.</p>
+<h2>Comment être remboursé ?</h2>
+<p>Ce sont Apple et Google qui remboursent : <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> sur iPhone, <a href="https://play.google.com/store/account/orderhistory">vos commandes Google Play</a> sur Android.</p>
+<h2>Le jeu est lent</h2>
+<p>Mairie, Réglages, Qualité de l'image, « Légère ».</p>
+</section>
+</main>
+<script>
+function langue(){var f=location.hash==='#fr'||location.hash!=='#en'&&/^fr/i.test(navigator.language||'');document.documentElement.lang=f?'fr':'en';document.getElementById('fr-s').hidden=!f;document.getElementById('en-s').hidden=f;document.getElementById('nfr').setAttribute('aria-current',f);document.getElementById('nen').setAttribute('aria-current',!f)}
+addEventListener('hashchange',langue);langue();
+</script>
+</body>
+</html>
